@@ -25,13 +25,13 @@ export const WEDDING_DATA = {
       "text": "So they are no longer two, but one flesh. Therefore what God has joined together, let no one separate.",
       "reference": "Matthew 19:6"
     },
-    "dateLabel": "29 · 01 · 2027",
-    "longDate": "Friday, 29 January 2027",
-    "dateISO": "2027-01-29T13:00:00+05:30",
-    "endISO": "2027-01-29T18:00:00+05:30",
+    "dateLabel": "09 · 02 · 2027",
+    "longDate": "Tuesday, 9 February 2027",
+    "dateISO": "2027-02-09T13:00:00+05:30",
+    "endISO": "2027-02-09T18:00:00+05:30",
     "salutation": "Dear friends and family,",
     "invitationNote": "Love brought us together, and faith will keep us together. We would be so honoured if you joined us as we say our vows and begin forever, together.",
-    "eventBanner": "FRIDAY 29 JANUARY 2027 | KHAMARI, TIKRIKILLA",
+    "eventBanner": "TUESDAY 9 FEBRUARY 2027 | KHAMARI, TIKRIKILLA",
     "scheduleNote": "All times are local to the venue."
   },
   "schedule": [

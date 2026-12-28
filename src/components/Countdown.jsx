@@ -141,10 +141,10 @@ export default function Countdown({ data }) {
               <div className="circle-date-top" aria-hidden="true">— &diams; —</div>
 
               <div className="circle-date-grid">
-                <div className="date-col date-col-day">FRIDAY</div>
+                <div className="date-col date-col-day">TUESDAY</div>
                 <div className="date-col date-col-center">
-                  <span className="date-month">JANUARY</span>
-                  <span className="date-num">29</span>
+                  <span className="date-month">FEBRUARY</span>
+                  <span className="date-num">9</span>
                   <span className="date-year">2027</span>
                 </div>
                 <div className="date-col date-col-time">1:00 PM</div>
